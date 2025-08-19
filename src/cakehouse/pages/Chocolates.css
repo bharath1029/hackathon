@@ -1,0 +1,66 @@
+/* chocolates */
+
+.chocolate-container {
+  margin: 0px 50px;
+  background-color: #ebfff8;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  margin: 0px;
+  justify-content:center;
+  gap: 50px;
+
+}
+.chocolate-container:hover {
+  animation: card-float 0.3s ease forwards;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.chocolate-card:hover {
+  animation: card-float 0.3s ease forwards;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.chocolate-card {
+  width: 18rem;
+  flex: 0 0 auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.chocolate-img-top {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.chocolate-img-top:hover {
+ transform: scale(1.05);
+}
+
+.chocolate-body {
+  padding: 15px;
+}
+
+.chocolate-title {
+  font-weight: bold;
+}
+
+.chocolate-text {
+  margin-bottom: 10px;
+}
+
+.btn {
+  background-color: #6f42c1;
+  color: white;
+  padding: 8px 12px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background-color: #563d7c;
+}

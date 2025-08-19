@@ -1,0 +1,152 @@
+/* NAVBAR */
+
+.plants-navbar {
+  background-color: #c5fcac;
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+  border-bottom: 2px solid #f5cba7;
+  width: 100%;
+}
+
+.nav-start-plants {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex: 0 0 auto; 
+  width: 20%;
+
+}
+
+.nav-start-plants img {
+   width: 50px;
+  height: 50px;
+  border-radius: 50px ;
+  margin-right: 10px;
+  margin-left: 00px;
+}
+
+.nav-mid-plants {
+  flex: 1; 
+  
+}
+
+.nav-mid-plants .nav-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list li {
+  position: relative;
+}
+
+.nav-list a,
+.dropbtn {
+  text-decoration: none;
+  color: #6e3a23;
+  padding: 8px 12px;
+  display: block;
+  font-weight: bold;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fbeee0;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  min-width: 160px;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  padding: 10px 15px;
+  display: block;
+  color: #6e3a23;
+}
+
+.dropdown-content a:hover {
+  background-color: #ffe1c1;
+}
+
+/* .nav-end-plants{
+
+} */
+
+
+
+.plant-container {
+  background-color: #c5fcac;
+  display: flex;
+  gap: 50px;
+  margin: 0px;
+  justify-content: center;
+  overflow-x: auto;
+  padding:0px 20px;
+}
+
+.plant-container:hover {
+  animation: card-float 0.3s ease forwards;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.plant-card:hover {
+  animation: card-float 0.3s ease forwards;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.plant-card {
+ width: 18rem;
+  flex: 0 0 auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.plant-img-top {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.plant-img-top:hover {
+ transform: scale(1.05);
+}
+
+.plant-body {
+  padding: 15px;
+}
+
+.plant-title {
+  font-weight: bold;
+}
+
+.plant-text {
+  margin-bottom: 10px;
+}
+
+.plant-btn {
+  background-color: #6f42c1;
+  color: white;
+  padding: 8px 12px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.plant-btn:hover {
+  background-color: #563d7c;
+}
